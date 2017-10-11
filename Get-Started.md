@@ -44,4 +44,10 @@ To create a Wodel program, you can start by coding the interesting mutations. Wo
 
 ![Wodel Development](http://gomezabajo.github.io/Wodel/images/wodel.png)
 
+## Seed models synthesis
+
+You can introduce your own seed models, or you can choose to automatically generate them with the seed model synthesizer provided by Wodel. Generate a battery of seed models by right-clicking over the .mutator file in the project explorer, and selecting Wodel... → Generate seed models.
+
+![Seed Synthesis Wizard](http://gomezabajo.github.io/Wodel/images/seedWizard.png)
+
 
