@@ -38,7 +38,7 @@ Wizard will guide you through the new project creation process. You will need to
 
 ![New Wodel Project Meta-Model](http://gomezabajo.github.io/Wodel/images/newWodel2.png)
 
-## Creating a Simple Wodel program
+## Creating a simple Wodel program
 
 To create a Wodel program, you can start by coding the interesting mutations. Wodel IDE provides code completion, and code validation.
 
