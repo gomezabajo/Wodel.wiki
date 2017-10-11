@@ -30,11 +30,18 @@ Select and install Wodel.
 
 Now create a new Wodel project by choosing File → New → Other… from the main menu. The dialog offers a couple of different project types. Select New Wodel Project from the category Wodel and continue via Next.
 
-![New Wodel Project](https://github.com/gomezabajo/Wodel/blob/gh-pages/images/newWodel.png?raw=true)
+![New Wodel Project](http://gomezabajo.github.io/Wodel/images/newWodel.png)
 
 Wizard will guide you through the new project creation process. You will need to introduce the domain meta-model, in order to let the Wodel engine load it.
 
-![New Wodel Project Names](https://github.com/gomezabajo/Wodel/blob/gh-pages/images/newWodel1.png?raw=true)
+![New Wodel Project Names](http://gomezabajo.github.io/Wodel/images/newWodel1.png)
 
-![New Wodel Project Meta-Model](https://github.com/gomezabajo/Wodel/blob/gh-pages/images/newWodel2.png?raw=true)
+![New Wodel Project Meta-Model](http://gomezabajo.github.io/Wodel/images/newWodel2.png)
+
+## Creating a Simple Wodel program
+
+To create a Wodel program, you can start by coding the interesting mutations. Wodel editor has code completion, and validation.
+
+![Wodel Development](http://gomezabajo.github.io/Wodel/images/wodel.png)
+
 
