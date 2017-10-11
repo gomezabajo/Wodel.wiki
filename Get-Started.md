@@ -42,7 +42,7 @@ Wizard will guide you through the new project creation process. You will need to
 
 To create a Wodel program, you can start by coding the interesting mutations. Wodel IDE provides code completion, and code validation.
 
-![Wodel Development](http://gomezabajo.github.io/Wodel/images/wodel.png)
+![Wodel Development](http://gomezabajo.github.io/Wodel/images/wodelIDE.png)
 
 ## Seed models synthesis
 
