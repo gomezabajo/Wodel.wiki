@@ -8,7 +8,7 @@ In this tutorial you will create a Wodel project, execute some Wodel mutations, 
 
 ## Audience
 
-This tutorial is designed for mutation developers that are interested on improving the mutation development processs.
+This tutorial is designed for mutation developers that are interested on improving the mutation development process.
 
 This tutorial will bring at intermediate level of expertise, where you will be able to use the Wodel IDE to develop a Wodel program, and generate the mutants. From this level, you can take yourself at higher level of expertise, understanding how to use Wodel with different domains.
 
@@ -50,4 +50,10 @@ You can introduce your own seed models, or you can choose to automatically gener
 
 ![Seed Synthesis Wizard](http://gomezabajo.github.io/Wodel/images/seedWizard.png)
 
+The seed models are stored on the model folder.
 
+## Mutants generation
+
+Generate the mutants by right-clicking over the .mutator file in the project explorer, and selecting Wodel... → Execute Mutations.
+
+![Mutants generation](http://gomezabajo.github.io/Wodel/images/contextMenu.png)
