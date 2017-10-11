@@ -56,4 +56,4 @@ The seed models are stored on the model folder.
 
 Generate the mutants by right-clicking over the .mutator file in the project explorer, and selecting Wodel... → Execute Mutations.
 
-![Mutants generation](http://gomezabajo.github.io/Wodel/images/seedWizard.png)
+![Mutants generation](http://gomezabajo.github.io/Wodel/images/contextMenu.png)
