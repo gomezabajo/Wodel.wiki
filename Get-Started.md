@@ -32,7 +32,7 @@ Now create a new Wodel project by choosing File → New → Other… from the ma
 
 ![New Wodel Project](https://github.com/gomezabajo/Wodel/blob/gh-pages/images/newWodel.png?raw=true)
 
-Wizard will guide you through the new project creation process. You will need to introduce the domain meta-model path, therefore the Wodel engine is able to load it.
+Wizard will guide you through the new project creation process. You will need to introduce the domain meta-model, in order to let the Wodel engine load it.
 
 ![New Wodel Project Names](https://github.com/gomezabajo/Wodel/blob/gh-pages/images/newWodel1.png?raw=true)
 
