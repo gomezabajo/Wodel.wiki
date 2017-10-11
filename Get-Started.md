@@ -31,3 +31,10 @@ Select and install Wodel.
 Now create a new Wodel project by choosing File → New → Other… from the main menu. The dialog offers a couple of different project types. Select New Wodel Project from the category Wodel and continue via Next.
 
 ![New Wodel Project](https://github.com/gomezabajo/Wodel/blob/gh-pages/images/newWodel.png?raw=true)
+
+Wizard will guide you through the new project creation process. You will need to introduce the domain meta-model path, therefore the Wodel engine is able to load it.
+
+![New Wodel Project Names](https://github.com/gomezabajo/Wodel/blob/gh-pages/images/newWodel1.png?raw=true)
+
+![New Wodel Project Meta-Model](https://github.com/gomezabajo/Wodel/blob/gh-pages/images/newWodel2.png?raw=true)
+
