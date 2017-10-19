@@ -80,3 +80,25 @@ Configure the footprints options: generate the footprints only for concrete clas
 Configure these several values for the seed models generation.
 
 ![Mutants generation](http://gomezabajo.github.io/Wodel/images/seedsPreferences.png)
+
+## Wodel footprints
+
+Show the Wodel footprints view by right-clicking over the Wodel Editor, and selecting each of the provided footprints.
+
+* Meta-model Static Footprint
+
+Shows which elements in the meta-model are affected by the Wodel mutations. These static footprints are divided on two types: explicit footprints, that are the explicit variations included in the Wodel program; and implicit footprints, that are the resulting variations in the meta-model when applying the explicit ones.
+
+![Mutants generation](http://gomezabajo.github.io/Wodel/images/footprints.png)
+
+* Operator Static Footprint
+
+Shows the static footprints by each Wodel mutation operator.
+
+* Net Dynamic Footprint
+
+Net effect of the program execution calculated by differencing the seed model and the mutant.
+
+* Debug Dynamic Footprint
+
+Detailed enumeration of applied operators.
