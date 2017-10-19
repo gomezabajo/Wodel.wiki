@@ -89,7 +89,7 @@ Show the Wodel footprints view by right-clicking over the Wodel Editor, and sele
 
 Shows which elements in the meta-model are affected by the Wodel mutations. These static footprints are divided on two types: explicit footprints, that are the explicit variations included in the Wodel program; and implicit footprints, that are the resulting variations in the meta-model when applying the explicit ones.
 
-![Mutants generation](http://gomezabajo.github.io/Wodel/images/footprints.png)
+![Mutants generation](http://gomezabajo.github.io/Wodel/images/metamodelFootprints.png)
 
 * Operator Static Footprint
 
