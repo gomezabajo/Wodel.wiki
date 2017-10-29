@@ -1,6 +1,6 @@
 ## Adding a mutants equivalence extension
 
-The Wodel IDE provides an easy way for adding your own mutants equivalence extensions. In this tutorial you will learn to create a simple extension.
+The Wodel IDE provides an easy way for adding your own mutants equivalence extensions. In this tutorial you will learn to create an equivalence extension.
 
 ## Create an empty Eclipse plug-in
 
