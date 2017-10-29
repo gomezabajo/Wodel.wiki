@@ -56,7 +56,7 @@ The getURI() method is used to identify which meta-model is going to be compatib
 
 ## Using the equivalence extension
 
-Run the second instance of Eclipse and create a new Wodel Project. Then you can select to use your new equivalence extension by accessing the Wodel general preferences page.
+Run a second instance of Eclipse and create a new Wodel Project. Then you can select to use your new equivalence extension by accessing the Wodel general preferences page.
 
 ![New Comparison Example Preferences](http://gomezabajo.github.io/Wodel/images/newCmpPreferences.png)
 
