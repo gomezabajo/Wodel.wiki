@@ -40,7 +40,7 @@ Now you are ready to develop the equivalence extension. Go to the created Java c
 
     boolean doCompare(String arg0, String arg1, String arg2) {}
 
-The method doCompare receives three String arguments: arg0 is the path to the domain meta-model; arg1 is the path to the first model of the comparison; and arg2 is the path to the second model of the comparison. Include here your equivalence implementation. It returns true if the models arg1 and arg2 are equivalent, and false if they are not.
+The method doCompare receives three String arguments: arg0 is the path to the domain meta-model; arg1 is the path to the first model of the comparison; and arg2 is the path to the second model of the comparison. Include here your equivalence implementation. This method returns true if the models arg1 and arg2 are equivalent, and false if they are not.
 
     String getName() {
         return "Comparison Example";
