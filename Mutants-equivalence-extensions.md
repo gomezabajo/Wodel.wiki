@@ -30,7 +30,7 @@ Press the finish button.
 
 ![New Comparison Example Class](http://gomezabajo.github.io/Wodel/images/newCmpClass.png)
 
-After that you will need to add the required package to the MANIFEST.MF file. This import package name is comparison.run.
+After that you will need to add the required imported package to the MANIFEST.MF file. This imported package name is comparison.run.
 
 ![New Comparison Example Import Packages](http://gomezabajo.github.io/Wodel/images/newCmpImports.png)
 
