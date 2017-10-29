@@ -52,7 +52,7 @@ This method getName() returns the name that identifies this equivalence extensio
         return "";
     }
 
-The getURI() method is used to identify which meta-model is going to be compatible with this equivalence extension. When creating an equivalence extension for a determined meta-model, you must include here the nsURI of the given meta-model. You can return the empty string "" if you are developing a generic equivalence extension.
+The getURI() method is used to identify which meta-model is going to be compatible with this equivalence extension. When creating an equivalence extension specific for a determined meta-model, you must include here the nsURI of the given meta-model. You can return the empty string "" if you are developing a generic equivalence extension.
 
 ## Using the equivalence extension
 
