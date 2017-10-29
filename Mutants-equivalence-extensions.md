@@ -46,7 +46,7 @@ The method doCompare receives three String arguments: arg0 is the path to the do
         return "Comparison Example";
     }
 
-This method returns the name that identifies this equivalence extension. It is the name that will appear on the equivalence extensions drop down list on the preferences page.
+This method getName() returns the name that identifies this equivalence extension. It is the name that will appear on the equivalence extensions drop down list on the preferences page.
 
     String getURI() {
         return "";
