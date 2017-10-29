@@ -16,7 +16,7 @@ First of all, you will need to create an empty Eclipse plug-in project. In the W
 
 Go to the Extensions tab on the MANIFEST.MF file and add the MutComparison extension point. Press the finish button.
 
-![New Comparison Example Select Extension Point](http://gomezabajo.github.io/Wodel/images/newCmpSelEP.png)
+![New Comparison Example Select Extension Point](http://gomezabajo.github.io/Wodel/images/newCmpSelEP png)
 
 Press yes to add the new plug-in dependencies.
 
