@@ -79,7 +79,7 @@ Configure the footprints options: generate the footprints only for concrete clas
 
 Configure these several values for the seed models generation.
 
-![Mutants generation](http://gomezabajo.github.io/Wodel/images/seedsPreferences.png)
+![Mutants generation](http://gomezabajo.github.io/Wodel/images/seedPreferences.png)
 
 ## Wodel footprints
 
