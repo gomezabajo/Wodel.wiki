@@ -40,7 +40,7 @@ Now you are ready to develop the equivalence extension. Go to the Java class fil
 
     boolean doCompare(String arg0, String arg1, String arg2) {}
 
-The method doCompare receives three String arguments: arg0 is the path to the domain meta-model; arg1 is the path to the first model of the comparison; and arg2 is the path to the second model of the comparison.
+The method doCompare receives three String arguments: arg0 is the path to the domain meta-model; arg1 is the path to the first model of the comparison; and arg2 is the path to the second model of the comparison. Include here your equivalence implementation.
 
     String getName() {}
 
@@ -52,7 +52,10 @@ The getURI() method is used to identify which meta-model is going to be compatib
 
 ## Using the equivalence extension
 
-Run the second instance of Eclipse and create a new Wodel Project. 
+Run the second instance of Eclipse and create a new Wodel Project. Then you can select to use your new equivalence extension by accessing the Wodel general preferences page.
+
+![New Comparison Example Preferences](http://gomezabajo.github.io/Wodel/images/newCmpPreferences.png)
+
 
 
 
