@@ -36,7 +36,7 @@ After that you will need to add the required imported package to the MANIFEST.MF
 
 ## Develop your equivalence extension
 
-Now you are ready to develop the equivalence extension. Go to the Java class file and add the unimplemented methods from the Eclipse code completion assistant. This action will create three methods that are explained below:
+Now you are ready to develop the equivalence extension. Go to the created Java class file and add the unimplemented methods from the Eclipse code completion assistant. This action will create three methods that are explained below:
 
     boolean doCompare(String arg0, String arg1, String arg2) {}
 
