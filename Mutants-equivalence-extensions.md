@@ -40,15 +40,19 @@ Now you are ready to develop the equivalence extension. Go to the Java class fil
 
     boolean doCompare(String arg0, String arg1, String arg2) {}
 
-The method doCompare receives three String arguments: arg0 is the path to the domain meta-model; arg1 is the path to the first model of the comparison; and arg2 is the path to the second model of the comparison. Include here your equivalence implementation.
+The method doCompare receives three String arguments: arg0 is the path to the domain meta-model; arg1 is the path to the first model of the comparison; and arg2 is the path to the second model of the comparison. Include here your equivalence implementation. It returns true if the models arg1 and arg2 are equivalent, and false if they are not.
 
-    String getName() {}
+    String getName() {
+        return "Comparison Example";
+    }
 
-This method gives the name that identifies this equivalence extension. It is the name that will appear on the equivalence extensions drop down list on the preferences page.
+This method returns the name that identifies this equivalence extension. It is the name that will appear on the equivalence extensions drop down list on the preferences page.
 
-    String getURI() {}
+    String getURI() {
+        return "";
+    }
 
-The getURI() method is used to identify which meta-model is going to be compatible with this equivalence extension. When creating an equivalence extension for a determined meta-model, you must include here the nsURI of the meta-model. If you are developing a generic equivalence extension, you can return the empty string "".
+The getURI() method is used to identify which meta-model is going to be compatible with this equivalence extension. When creating an equivalence extension for a determined meta-model, you must include here the nsURI of the given meta-model. You can return the empty string "" if you are developing a generic equivalence extension.
 
 ## Using the equivalence extension
 
