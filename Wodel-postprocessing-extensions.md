@@ -49,4 +49,4 @@ The doRun() method specifies the commands that are going to be applied when exec
 
 ## Using the postprocessing extension
 
-Run a second instance of Eclipse and create a new Wodel Project. Then you can select to use your new postprocessing extension when creating a new Wodel project.
+Run a second instance of Eclipse and create a new Wodel Project. There you can select to use your new postprocessing extension.
