@@ -35,7 +35,7 @@ Now you are ready to develop the Wodel postprocessing application. Go to the cre
     boolean doGenerate(String arg0, String arg1, String arg2, String arg3, IProject arg4, IFolder arg5,
 	IFolder arg6, IProgressMonitor arg7) {}
 
-The method doGenerate receives four String arguments: arg0, arg1, arg2, and arg3; three IProject arguments: arg4, arg5, and arg6; and an IProgressMonitor argument: arg7.
+The method doGenerate receives four String arguments: arg0 (Wodel source code filename), arg1 (domain meta-model), arg2 (Wodel project name), and arg3 (mutants output path); one IProject argument: arg4 (Wodel project); two IFolder argument: arg5 (source path folder), and arg6 (configuration path folder); and an IProgressMonitor argument: arg7 (progress monitor).
 
     String getName() {
         return "Comparison Example";
