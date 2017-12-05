@@ -89,22 +89,22 @@ Show the Wodel footprints view by right-clicking over the Wodel Editor, and sele
 
 Shows which elements in the meta-model are affected by the Wodel mutations. These static footprints are divided on two types: explicit footprints, that are the explicit variations included in the Wodel program; and implicit footprints, that are the resulting variations in the meta-model when applying the explicit ones.
 
-![Meta-model Static Footprints](http://gomezabajo.github.io/Wodel/images/metamodelFootprint.png)
+![Meta-model Static Footprints](http://gomezabajo.github.io/Wodel/images/footprintMetamodel.png)
 
 * Operator Static Footprint
 
 Shows the static footprints by each Wodel mutation operator. These footprints can be used to check the static behaviour of each mutation operator separatedly. These static footprints are also divided on explicit footprints, and implicit footprints.
 
-![Operator Static Footprints](http://gomezabajo.github.io/Wodel/images/operatorFootprint.png)
+![Operator Static Footprints](http://gomezabajo.github.io/Wodel/images/footprintOperator.png)
 
 * Net Dynamic Footprint
 
 Net effect of the program execution calculated by differencing the seed model and the mutant. These footprints show the net creation/modification/deletion operations that had an effect on the generated mutants.
 
-![Net Dynamic Footprints](http://gomezabajo.github.io/Wodel/images/netFootprint.png)
+![Net Dynamic Footprints](http://gomezabajo.github.io/Wodel/images/footprintNet.png)
 
 * Debug Dynamic Footprint
 
 Detailed enumeration of applied operators. These debug dynamic footprints show the creation/modification/deletion operations that had an effect on the generated mutants, plus those included in the Wodel program that can't be obtained from the variations on the mutants, but we can get from the applied mutations registry.
 
-![Debug Dynamic Footprints](http://gomezabajo.github.io/Wodel/images/debugFootprint.png)
+![Debug Dynamic Footprints](http://gomezabajo.github.io/Wodel/images/footprintDebug.png)
