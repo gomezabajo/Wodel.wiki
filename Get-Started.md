@@ -93,7 +93,7 @@ Shows which elements in the meta-model are affected by the Wodel mutations. Thes
 
 * Operator Static Footprint
 
-Shows the static footprints by each Wodel mutation operator. These footprints can be used to check the static behaviour of each mutation operator by itself. These static footprints are also divided on explicit footprints, and implicit footprints.
+Shows the static footprints by each Wodel mutation operator. These footprints can be used to check the static behaviour of each mutation operator separatedly. These static footprints are also divided on explicit footprints, and implicit footprints.
 
 ![Operator Static Footprints](http://gomezabajo.github.io/Wodel/images/operatorFootprint.png)
 
