@@ -87,7 +87,10 @@ Show the Wodel footprints view by right-clicking over the Wodel Editor, and sele
 
 * Meta-model Static Footprint
 
-Shows which elements in the meta-model are affected by the Wodel mutations. These static footprints are divided on two types: explicit footprints, that are the explicit variations included in the Wodel program; and implicit footprints, that are the resulting variations in the meta-model when applying the explicit ones.
+Shows which elements in the meta-model are affected by the Wodel mutations. These static footprints are divided on two types: explicit footprints, that are the explicit creations (C), modifications (M), and deletions (D) included in the Wodel program; and implicit footprints, that are the resulting creations (IC), modifications (IM) and deletions (ID) in the meta-model when applying the explicit ones.
+
+For instance, the cell for the explicit creation of class State contains 1c 2f, because the program contains one
+explicit creation of State objects, and two explicit creations of its features.
 
 ![Meta-model Static Footprints](http://gomezabajo.github.io/Wodel/images/footprintMModel.png)
 
@@ -99,12 +102,12 @@ Shows the static footprints by each Wodel mutation operator. These footprints ca
 
 * Net Dynamic Footprint
 
-Net effect of the program execution calculated by differencing the seed model and the mutant. These footprints show the net creation/modification/deletion operations that had an effect on the generated mutants.
+Net effect of the program execution calculated by differencing the seed model and the mutant. These footprints show the net operations that had an effect on the generated mutants.
 
 ![Net Dynamic Footprints](http://gomezabajo.github.io/Wodel/images/footprintNet.png)
 
 * Debug Dynamic Footprint
 
-Detailed enumeration of applied operators. These debug dynamic footprints show the creation/modification/deletion operations that had an effect on the generated mutants, plus those included in the Wodel program that can't be obtained from the variations on the mutants, but we can get from the applied mutations registry.
+Detailed enumeration of applied operators. These debug dynamic footprints show the operations that had an effect on the generated mutants, plus those included in the Wodel program that can't be obtained from the variations on the mutants, but we can get from the applied mutations registry.
 
 ![Debug Dynamic Footprints](http://gomezabajo.github.io/Wodel/images/footprintDebug.png)
