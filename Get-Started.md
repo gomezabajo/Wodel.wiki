@@ -105,6 +105,6 @@ Net effect of the program execution calculated by differencing the seed model an
 
 * Debug Dynamic Footprint
 
-Detailed enumeration of applied operators. These debug dynamic footprints show the creation/modification/deletion operations that have an effect on the generated mutants, plus those included in the Wodel program that can't be obtained from the variations on the mutants, but we can get from the applied mutations registry.
+Detailed enumeration of applied operators. These debug dynamic footprints show the creation/modification/deletion operations that had an effect on the generated mutants, plus those included in the Wodel program that can't be obtained from the variations on the mutants, but we can get from the applied mutations registry.
 
 ![Debug Dynamic Footprints](http://gomezabajo.github.io/Wodel/images/debugFootprint.png)
