@@ -22,9 +22,67 @@ If we include a mutation operator to select or to create an element, and we woul
 
 # Supported mutation primitives
 
-Wodel provides these mutation primitives for object creation/modification/deletion:
+Wodel provides these mutation primitives for object selection/creation/modification/deletion:
 
-* clone: can create a shallow clone for the given object
+* select (sample): selects the given object or a set of objects by using the 'sample' keyword.
+* create: creates an object of the given type.
+* (deep) clone: can create a shallow clone for the given object or a deep clone by using the 'deep' keyword.
+* modify: modifies the given object with the given changes.
+* retype: modifies the type of the given object by the given sibling type.
+* remove: deletes the given object.
+
+![Wodel mutation primitives to modify objects](http://gomezabajo.github.io/Wodel/images/mutop_tut_04.png)
+
+Along with these mutation primitives for reference creation/modification/deletion:
+
+* create reference.
+* modify target reference.
+* modify source reference.
+* remove reference.
+
+This is just an example to show these mutation primitives, it is not intended to be executed:
+
+![Wodel mutation primitives to modify references](http://gomezabajo.github.io/Wodel/images/mutop_tut_05.png)
+
+# Supported selection strategies
+
+As you may have already noticed, Wodel provides a set of selection strategies fulfilling a conditional clause:
+
+* all: a list with all the elements that satisfy the conditional clause.
+* sample: a list with all the elements that satisfy the conditional clause.
+* one: a random element that satisfies the conditional clause.
+* typed: an element that is of this given type.
+* closure: the closure of elements of the given reference.
+* other: a different element to the current element at the given reference.
+* <variable name>: you can just place the name of a variable in order to apply to it any mutation operator.
+
+![Wodel selection strategies](http://gomezabajo.github.io/Wodel/images/mutop_tut_06.png)
+
+# Conditionals
+
+In order to provide a conditional criterion for the different selection strategies described above, the Wodel DSL provides the keyword 'where' along with the following possibilities:
+
+* self: it refers to the object(s) currently taken by the mutation operator.
+* [feature] = [value]: the given feature has the given value.
+* [feature] <> [value]: the given feature has a different value from the one given.
+* [feature] in [list]: the given feature is in the given list.
+* [feature] is typed [type]: the given feature is of the given type.
+* [feature] not typed [type]: the given feature is of a different type from the one given.
+
+![Wodel conditional possibilities](http://gomezabajo.github.io/Wodel/images/mutop_tut_07.png)
+
+# Operations to modify the object's features
+
+Wodel provides the functionality to modify the different features of the given object(s) with the keyword 'with' along with the following possibilities:
+
+* [feature] = [value]: sets the feature to the given value.
+* [feature] += [value]: adds the given value to the list referenced by the feature.
+* [feature] -= [value]: removes the given value from the list referenced by the feature.
+* reverse([boolean feature]): reverses the boolean value of the feature.
+* swap([feature1, feature2]): swaps the values of the given features.
+* unset([feature]): unsets the given feature.
+
+![Wodel modification possibilities](http://gomezabajo.github.io/Wodel/images/mutop_tut_08.png)
 
 
 
