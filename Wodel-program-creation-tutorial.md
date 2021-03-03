@@ -6,7 +6,7 @@ This is the look of what the Wodel project creator wizard creates:
 
 ![Wodel project creator wizard result](http://gomezabajo.github.io/Wodel/images/mutop_tut_01.png)
 
-# First interaction with the Wodel editor code completion assistant
+# Interaction with the Wodel editor code completion assistant
 
 By pressing [ctrl+space] at the left-hand side of the text 'SecurityPolicy', the editor will provide a list with all the classes contained in the Security Policies meta-model that we are using:
 
