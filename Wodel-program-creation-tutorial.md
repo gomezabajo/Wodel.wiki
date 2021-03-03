@@ -49,7 +49,6 @@ This is just an example to show these mutation primitives, it is not intended to
 As you may have already noticed, Wodel provides a set of selection strategies fulfilling a conditional clause:
 
 * all: a list with all the elements that satisfy the conditional clause.
-* sample: a list with all the elements that satisfy the conditional clause.
 * one: a random element that satisfies the conditional clause.
 * typed: an element that is of this given type.
 * closure: the closure of elements of the given reference.
