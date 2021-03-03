@@ -54,7 +54,7 @@ As you may have already noticed, Wodel provides a set of selection strategies fu
 * typed: an element that is of this given type.
 * closure: the closure of elements of the given reference.
 * other: a different element to the current element at the given reference.
-* <variable name>: you can just place the name of a variable in order to apply to it any mutation operator.
+* [variable name]: you can just place the name of a variable in order to apply to it any mutation operator.
 
 ![Wodel selection strategies](http://gomezabajo.github.io/Wodel/images/mutop_tut_06.png)
 
