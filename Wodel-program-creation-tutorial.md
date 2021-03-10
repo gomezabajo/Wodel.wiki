@@ -85,7 +85,7 @@ Wodel provides the functionality to modify the different features of the given o
 
 # Blocks of mutation operators
 
-We can classify the mutation operators in 'blocks' of mutation operators. This way, Wodel will apply each of the declared blocks independently, as independent mutation operators. This is the easiest way to distinguish each mutation operator. To achieve this functionality, we we must include the keyword 'blocks' at the beginning of the mutation operators section in the Wodel program:
+We can classify the mutation operators in 'blocks' of mutation operators. This way, Wodel will apply each of the declared blocks independently, as independent mutation operators. This is the easiest way to distinguish each mutation operator. To achieve this functionality, we must include the keyword 'blocks' at the beginning of the mutation operators section in the Wodel program. The following example declares the two mutation operators 'rtt' and 'rer' for the Security Policies meta-model:
 
 ![Wodel mutation operators blocks](http://gomezabajo.github.io/Wodel/images/mutop_tut_09.png)
 
