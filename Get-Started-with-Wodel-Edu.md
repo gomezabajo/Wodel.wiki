@@ -36,9 +36,13 @@ To install Graphviz, follow this link:
 
 https://graphviz.org/download/
 
+To allow Wodel-Edu to use Graphviz you need to add its installation path to the system path.
+
 To install Circuit Macros with batik, uncompress this zip file on your local disk:
 
 https://gomezabajo.github.io/Wodel/tools/dpic.zip
+
+Next, add the folder where you have uncompressed the tool to the Wodel-Edu renderer path in the Wodel-Edu preferences page, as we see next in this tutorial.
 
 ## Creating a new Wodel-Edu Project
 
