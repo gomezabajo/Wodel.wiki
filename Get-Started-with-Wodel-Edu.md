@@ -22,7 +22,7 @@ A basic understanding of Eclipse IDE is also required because the examples have 
 
 Wodel-Edu is available as an Eclipse plugin. Install it by choosing Help → Install New Software…. You will need to add the following software site:
 
-http://gomezabajo.github.io/Wodel/update-site/
+https://gomezabajo.github.io/Wodel/update-site/
 
 Select and install the Wodel plugin, it contains its post-processing extension Wodel-Edu.
 
@@ -38,7 +38,7 @@ https://graphviz.org/download/
 
 To install Circuit Macros with batik, uncompress this zip file on your local disk:
 
-http://gomezabajo.github.io/Wodel/tools/dpic.zip
+https://gomezabajo.github.io/Wodel/tools/dpic.zip
 
 ## Creating a new Wodel-Edu Project
 
