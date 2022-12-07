@@ -54,7 +54,7 @@ The Wizard will guide you through the new Wodel-Edu project creation process. Yo
 
 ## Creating a simple Wodel-Edu project
 
-A Wodel-Edu project describes the interesting mutation operators, and their intended execution schedule by means of the Wodel DSL, defines the graphical renderization of the models by means of the ModelDraw DSL, and specifies the textual representation of the models and the mutation operators by means of the ModelText and the MutaText DSLs. Finally, the EduTest describes additional features of the exercises to be generated, such as whether the set of exercises allow reattempts or not, or the exercise kind of each assignment among a set of seven. The Wodel-Edu IDE provides code completion, and code validation.
+A Wodel-Edu project describes the interesting mutation operators, and their intended execution schedule by means of the Wodel DSL, defines the graphical renderization of the models by means of the ModelDraw DSL, and specifies the textual representation of the models and the mutation operators by means of the ModelText and the MutaText DSLs. Finally, the EduTest DSL describes additional features of the exercises to be generated, such as whether the set of exercises allows reattempts or not, or the exercise kind of each assignment among a set of seven. The Wodel-Edu IDE provides code completion, and code validation.
 
 ![Wodel-Edu Development](http://gomezabajo.github.io/Wodel/images/wodelEduIDE.png)
 
