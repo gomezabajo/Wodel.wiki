@@ -26,6 +26,20 @@ http://gomezabajo.github.io/Wodel/update-site/
 
 Select and install the Wodel plugin, it contains its post-processing extension Wodel-Edu.
 
+You also need to have installed Java 8 on your local machine: 
+
+https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html
+
+![Java 8](http://gomezabajo.github.io/Wodel/images/java8.png)
+
+To install Graphviz, follow this link:
+
+https://graphviz.org/download/
+
+To install Circuit Macros with batik, uncompress this zip file on your local disk:
+
+http://gomezabajo.github.io/Wodel/tools/dpic.zip
+
 ## Creating a new Wodel-Edu Project
 
 Now create a new Wodel-Edu project by choosing File → New → Other… from the main menu. The dialog offers a couple of different project types. Select New Wodel Project from the category Wodel. Select the Wodel-Edu post-processing extension and continue via Next.
