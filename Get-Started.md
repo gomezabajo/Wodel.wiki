@@ -22,7 +22,7 @@ A basic understanding of Eclipse IDE is also required because the examples have 
 
 Wodel is available as an Eclipse plugin. Install it by choosing Help → Install New Software…. You will need to add the following software site:
 
-http://gomezabajo.github.io/Wodel/update-site/
+https://gomezabajo.github.io/Wodel/update-site/
 
 Select and install Wodel.
 
