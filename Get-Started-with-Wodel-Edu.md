@@ -4,7 +4,7 @@ The goal of this tutorial is to present Wodel-Edu through a simple example. You 
 
 ## Introduction
 
-In this tutorial, you will create a Wodel-Edu project, generate a set of exercises, and see all the features that Wodel-Ese provides to ease exercise generation.
+In this tutorial, you will create a Wodel-Edu project, generate a set of exercises, and see all the features that Wodel-Edu provides to ease exercise generation.
 
 ## Audience
 
