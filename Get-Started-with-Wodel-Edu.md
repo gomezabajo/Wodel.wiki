@@ -76,6 +76,8 @@ Generate the mutants by right-clicking over the .mutator file in the project exp
 
 ![Mutants generation](http://gomezabajo.github.io/Wodel/images/contextMenuWodelEdu.png)
 
+The exercises are generated automatically using the different specifications when the mutant generation process has ended.
+
 ## Wodel-Edu preferences page
 
 There are some configurable Wodel-Edu features. Configure these features by clicking over Window in the menu bar, and selecting Preferences → Wodel-Edu.
