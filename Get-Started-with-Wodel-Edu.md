@@ -88,9 +88,7 @@ Select the Wodel-Edu mode: web, Moodle, Android or iOS. Next, select the ModelDr
 
 ## Alternative textual representations extension
 
-You can use this tutorial to create your own alternative textual representation extensions:
-
-https://github.com/gomezabajo/Wodel/wiki/Alternative-textual-representation-example
+You can use this [tutorial](https://github.com/gomezabajo/Wodel/wiki/Alternative-textual-representation-example) to create your own alternative textual representation extensions.
 
 # Acknowledgements
 
